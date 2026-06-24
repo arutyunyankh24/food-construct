@@ -1,0 +1,458 @@
+.menu-section {
+    margin-bottom: 40px;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 18px;
+}
+
+.filters button {
+    padding: 10px 18px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Nunito", Arial, sans-serif;
+    font-size: 18px;
+    color: #000000;
+    background-color: #f1eee9;
+}
+
+.filters button:hover,
+.filters button.active {
+    color: white;
+    background-color: tomato;
+}
+
+.dishes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.dish-card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 40px;
+    border: 2px solid transparent;
+    border-radius: 35px;
+    cursor: pointer;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+    background-color: white;
+}
+
+.dish-card:hover {
+    border-color: tomato;
+}
+
+.dish-card.selected {
+    border-color: tomato;
+}
+
+.dish-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin: 0 0 20px;
+    border-radius: 35px;
+}
+
+.dish-card p {
+    max-width: none;
+    line-height: 1.2;
+}
+
+.dish-price {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.dish-name {
+    min-height: 58px;
+    font-size: 22px;
+}
+
+.dish-weight {
+    margin-top: auto;
+    font-size: 20px;
+    color: gray;
+}
+
+.dish-card button {
+    margin-top: 10px;
+    padding: 10px 30px;
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Nunito", Arial, sans-serif;
+    font-size: 20px;
+    color: #000000;
+    background-color: #f1eee9;
+}
+
+.dish-card:hover button {
+    background-color: #d3d3d3;
+}
+
+.dish-card.selected button {
+    background-color: #d3d3d3;
+}
+
+@media (max-width: 800px) {
+    .dishes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-section h2 {
+        text-align: center;
+    }
+
+    .filters {
+        justify-content: center;
+    }
+
+    .dishes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dish-card {
+        padding: 28px 34px;
+    }
+}
+
+.order-section {
+    width: calc(100% - 150px);
+    max-width: 900px;
+    margin: 10px 75px 45px;
+    padding: 0;
+}
+
+.combo-section {
+    width: calc(100% - 150px);
+    max-width: 1180px;
+    margin: 0 75px 60px;
+    padding: 0;
+}
+
+.combo-section h2 {
+    margin: 0 0 26px;
+    text-align: center;
+}
+
+.combo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.combo-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    justify-content: center;
+    gap: 18px;
+    min-height: 240px;
+    padding: 24px;
+    border-radius: 28px;
+    background-color: white;
+    filter: drop-shadow(12px 14px 18px rgba(0, 0, 0, 0.12));
+}
+
+.combo-dish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 120px;
+    text-align: center;
+}
+
+.combo-dish img {
+    width: 86px;
+    height: 86px;
+    margin: 0 0 10px;
+    border-radius: 20px;
+    object-fit: cover;
+    transition: transform 0.2s ease;
+}
+
+.combo-dish img:hover {
+    transform: translateY(-8px) scale(1.08);
+}
+
+.combo-dish p {
+    max-width: none;
+    font-size: 18px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.combo-dish span {
+    margin-top: 6px;
+    font-size: 16px;
+    line-height: 1.25;
+    color: #777777;
+}
+
+.dessert-info {
+    align-items: center;
+}
+
+.order-section h2 {
+    margin: 0 0 45px;
+    text-align: center;
+}
+
+.order-section form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 90px;
+}
+
+.order-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.order-column h3 {
+    margin: 0 0 28px;
+    font-size: 28px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.order-summary {
+    min-height: 280px;
+    margin: 0 0 28px;
+}
+
+.empty-order {
+    max-width: none;
+    font-size: 24px;
+    line-height: 1.25;
+    color: #000000;
+}
+
+.summary-category {
+    margin: 0 0 30px;
+}
+
+.summary-category h4,
+.order-total h4 {
+    margin: 0 0 4px;
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 800;
+    color: #000000;
+}
+
+.summary-category p,
+.order-total p {
+    max-width: none;
+    font-size: 24px;
+    line-height: 1.2;
+    color: #000000;
+}
+
+.order-total {
+    margin: 38px 0 0;
+}
+
+.order-column label,
+.radio-title {
+    margin: 0 0 6px;
+    font-size: 18px;
+    line-height: 1.2;
+    color: #000000;
+}
+
+.order-column select,
+.order-column input,
+.order-column textarea {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 0 18px;
+    padding: 6px 8px;
+    border: 1px solid #777777;
+    font-family: "Nunito", Arial, sans-serif;
+    font-size: 16px;
+    color: #000000;
+    background-color: #ffffff;
+}
+
+.order-column input[type="hidden"] {
+    display: none;
+}
+
+.order-column select,
+.order-column input {
+    height: 36px;
+}
+
+.order-column textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.checkbox-row,
+.radio-row {
+    display: flex;
+    align-items: center;
+    max-width: 340px;
+    margin: 0 0 14px;
+}
+
+.checkbox-row input,
+.radio-row input {
+    width: auto;
+    height: auto;
+    margin: 0 6px 0 0;
+}
+
+.checkbox-row label,
+.radio-row label {
+    margin: 0;
+    font-size: 16px;
+}
+
+.radio-title {
+    margin-top: 4px;
+    font-weight: 700;
+}
+
+.form-note {
+    margin: -12px 0 18px;
+    max-width: 320px;
+    font-size: 14px;
+    font-style: italic;
+    color: #000000;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.form-actions button {
+    min-width: 120px;
+    padding: 8px 18px;
+    border: 1px solid #555555;
+    cursor: pointer;
+    font-family: "Nunito", Arial, sans-serif;
+    font-size: 16px;
+    color: #000000;
+    background-color: #ffffff;
+}
+
+.form-actions button:hover {
+    color: white;
+    background-color: tomato;
+    border-color: tomato;
+}
+
+.notification-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.notification {
+    width: min(460px, 100%);
+    padding: 32px;
+    border-radius: 22px;
+    text-align: center;
+    background-color: white;
+    filter: drop-shadow(12px 16px 24px rgba(0, 0, 0, 0.22));
+}
+
+.notification h3 {
+    margin: 0 0 24px;
+    font-size: 26px;
+    line-height: 1.25;
+    color: #000000;
+}
+
+.notification button {
+    min-width: 130px;
+    padding: 10px 24px;
+    border: 1px solid tomato;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Nunito", Arial, sans-serif;
+    font-size: 18px;
+    color: white;
+    background-color: tomato;
+}
+
+.notification button:hover {
+    color: tomato;
+    background-color: white;
+}
+
+@media (max-width: 800px) {
+    .order-section {
+        width: calc(100% - 48px);
+        margin-right: 24px;
+        margin-left: 24px;
+    }
+
+    .order-section form {
+        gap: 45px;
+    }
+
+    .combo-section {
+        width: calc(100% - 48px);
+        margin-right: 24px;
+        margin-left: 24px;
+    }
+
+    .combo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .order-section h2 {
+        margin-bottom: 30px;
+    }
+
+    .order-section form {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .combo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .combo-card {
+        min-height: auto;
+    }
+
+    .order-column h3 {
+        text-align: center;
+    }
+
+    .order-column select,
+    .order-column input,
+    .order-column textarea,
+    .form-note,
+    .checkbox-row,
+    .radio-row {
+        max-width: none;
+    }
+
+    .form-actions {
+        justify-content: center;
+    }
+}

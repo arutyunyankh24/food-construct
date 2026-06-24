@@ -1,0 +1,242 @@
+:root {
+    --fc-ink: #111111;
+    --fc-muted: #5f6673;
+    --fc-cream: #f6f1e9;
+    --fc-line: #e8dfd3;
+    --fc-red: #ff5a46;
+    --fc-red-dark: #df3f30;
+    --fc-green: #208a65;
+    --fc-green-dark: #145f48;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: 84px;
+}
+
+body {
+    margin: 0;
+    font-family: "Nunito", Arial, sans-serif;
+    color: var(--fc-ink);
+    background-color: #ffffff;
+}
+
+.navbar {
+    padding: 14px 0;
+    box-shadow: 0 10px 28px rgba(17, 17, 17, 0.06);
+}
+
+.navbar-brand {
+    font-size: 1.35rem;
+    color: var(--fc-ink);
+}
+
+.nav-link {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--fc-ink);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--fc-red);
+}
+
+.hero-section {
+    position: relative;
+    min-height: 76vh;
+    padding-top: 76px;
+    overflow: hidden;
+    background-image: url("lunch.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.56);
+}
+
+.min-vh-75 {
+    min-height: calc(76vh - 76px);
+    padding: 88px 0 72px;
+}
+
+.hero-label,
+.section-label {
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: var(--fc-red);
+}
+
+.hero-section .lead {
+    max-width: 720px;
+    font-size: 1.25rem;
+    line-height: 1.65;
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight: 800;
+}
+
+.btn-lg {
+    padding: 12px 24px;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--fc-red);
+    --bs-btn-border-color: var(--fc-red);
+    --bs-btn-hover-bg: var(--fc-red-dark);
+    --bs-btn-hover-border-color: var(--fc-red-dark);
+    --bs-btn-active-bg: var(--fc-red-dark);
+    --bs-btn-active-border-color: var(--fc-red-dark);
+}
+
+.section-space {
+    padding: 86px 0;
+}
+
+.feature-card {
+    padding: 28px;
+    border: 1px solid var(--fc-line);
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 18px 45px rgba(17, 17, 17, 0.08);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--fc-red);
+}
+
+.feature-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-weight: 800;
+    color: #ffffff;
+    background-color: var(--fc-green);
+}
+
+.feature-card h3 {
+    margin: 22px 0 12px;
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.feature-card p {
+    margin: 0;
+    color: var(--fc-muted);
+    line-height: 1.6;
+}
+
+.cta-section {
+    background-color: #14241c;
+}
+
+.cta-section .btn-light {
+    color: var(--fc-ink);
+    background-color: #ffffff;
+    border-color: #ffffff;
+}
+
+.cta-section .btn-light:hover {
+    color: #ffffff;
+    background-color: var(--fc-green);
+    border-color: var(--fc-green);
+}
+
+.contact-list {
+    padding-left: 22px;
+    border-left: 4px solid var(--fc-green);
+}
+
+.contact-list p {
+    margin-bottom: 14px;
+    color: var(--fc-muted);
+    font-size: 1.05rem;
+}
+
+.contact-list strong {
+    color: var(--fc-ink);
+}
+
+.contact-list a {
+    font-family: "Nunito", Arial, sans-serif;
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--fc-green-dark);
+    text-decoration: none;
+}
+
+.contact-list a:hover {
+    color: var(--fc-red);
+}
+
+.feedback-form {
+    padding: 32px;
+    border: 1px solid var(--fc-line);
+    border-radius: 8px;
+    background-color: var(--fc-cream);
+}
+
+.form-label {
+    font-weight: 800;
+}
+
+.form-control {
+    border-color: #cfc7ba;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: var(--fc-green);
+    box-shadow: 0 0 0 0.25rem rgba(32, 138, 101, 0.16);
+}
+
+footer {
+    font-size: 0.95rem;
+}
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+        padding-top: 12px;
+    }
+
+    .hero-section {
+        min-height: auto;
+    }
+
+    .min-vh-75 {
+        min-height: auto;
+        padding: 76px 0 64px;
+    }
+}
+
+@media (max-width: 575px) {
+    .section-space {
+        padding: 64px 0;
+    }
+
+    .hero-section .display-2 {
+        font-size: 3rem;
+    }
+
+    .hero-section .lead {
+        font-size: 1.1rem;
+    }
+
+    .feedback-form {
+        padding: 22px;
+    }
+}
